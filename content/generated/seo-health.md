@@ -1,6 +1,6 @@
 # SEO Health Report
 
-**Last Generated:** 2026-11-23T16:34:39.357Z  
+**Last Generated:** 2026-11-30T06:01:29.233Z  
 **Total Files Analyzed:** 505
 
 ---
