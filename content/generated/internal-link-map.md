@@ -1,6 +1,6 @@
 # Internal Link Map
 
-**Last Generated:** 2026-11-30T06:01:29.232Z  
+**Last Generated:** 2026-12-07T06:01:39.892Z  
 **Files with Links:** 5
 
 ---
